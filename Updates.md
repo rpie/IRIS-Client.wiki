@@ -25,3 +25,9 @@
   - Optifine Installed By Default
   - Auto-Disabled FPS Sync & Boost Performance
 ***
+### 0.5
+  - General Optimization
+  - Cleaning Code
+  - Removed Unused Classes
+
+***
